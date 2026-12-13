@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="service.lutyo.kepkeret" name="Pi képkeret régi iPadre" version="0.1.0" provider-name="Lütyő">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+      <summary lang="hu_HU">Otthoni képkeret régi iPadre</summary>
+      <summary lang="en_GB">Local picture frame for older tablets</summary>
+      <description lang="hu_HU">Helyi képforrás, opcionális, egyirányú Google Drive letöltés. A fotókat a régi iPad Safariban mutatja.</description>
+      <platform>linux</platform>
+      <license>MIT</license>
+    </extension>
+  </addon>
+</addons>
